@@ -1,0 +1,18 @@
+
+╔══════════════════════════════════════════════════════════╗
+║            RÉSUMÉ DES RÉSULTATS FINAUX                   ║
+╠══════════════════════════════════════════════════════════╣
+║  Dataset           : PlantVillage                        ║
+║  Nombre de classes : 38                                      ║
+║  Images de test    : 3,800                                  ║
+║  TEST ACCURACY     : 98.39%                              ║
+║  Erreurs totales   : 61 / 3800                             ║
+║  Taux d'erreur     : 1.61%                                ║
+║  Meilleure classe  : Blueberry___healthy            ║
+║                      100.00%                           ║
+║  Classe difficile  : Corn_(maize)___Northern_Leaf_B ║
+║                      87.00%                           ║
+║  Avg Precision     : 0.9844                             ║
+║  Avg Recall        : 0.9839                             ║
+║  Avg F1-Score      : 0.9839                             ║
+╚══════════════════════════════════════════════════════════╝

@@ -1,0 +1,18 @@
+
+╔══════════════════════════════════════════════════════════╗
+║            RÉSUMÉ DES RÉSULTATS FINAUX                   ║
+╠══════════════════════════════════════════════════════════╣
+║  Dataset           : PlantVillage                        ║
+║  Nombre de classes : 38                                      ║
+║  Images de test    : 3,800                                  ║
+║  TEST ACCURACY     : 99.05%                              ║
+║  Erreurs totales   : 36 / 3800                             ║
+║  Taux d'erreur     : 0.95%                                ║
+║  Meilleure classe  : Apple___healthy                ║
+║                      100.00%                           ║
+║  Classe difficile  : Potato___healthy               ║
+║                      92.00%                           ║
+║  Avg Precision     : 0.9908                             ║
+║  Avg Recall        : 0.9905                             ║
+║  Avg F1-Score      : 0.9905                             ║
+╚══════════════════════════════════════════════════════════╝

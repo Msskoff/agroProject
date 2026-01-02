@@ -1,0 +1,34 @@
+
+╔══════════════════════════════════════════════════════════╗
+║            RÉSUMÉ DES RÉSULTATS FINAUX                   ║
+╠══════════════════════════════════════════════════════════╣
+║                                                          ║
+║  Dataset           : PlantVillage                        ║
+║  Nombre de classes : 38                                      ║
+║  Images de test    : 3,800                                  ║
+║                                                          ║
+║  TEST ACCURACY     : 99.00%                              ║
+║  Erreurs totales   : 38 / 3800                             ║
+║  Taux d'erreur     : 1.00%                                ║
+║                                                          ║
+║  Meilleure classe  : Apple___healthy                ║
+║                      100.00%                           ║
+║                                                          ║
+║  Classe difficile  : Tomato___Early_blight          ║
+║                      92.00%                           ║
+║                                                          ║
+║  Avg Precision     : 0.9901                             ║
+║  Avg Recall        : 0.9900                             ║
+║  Avg F1-Score      : 0.9900                             ║
+║                                                          ║
+╚══════════════════════════════════════════════════════════╝
+
+
+Fichiers générés:
+  - confusion_matrix_full.png
+  - confusion_matrix_normalized.png
+  - classification_report.txt
+  - class_metrics.csv
+  - accuracy_by_class.png
+  - top_confusions.csv
+  - error_distribution.png
